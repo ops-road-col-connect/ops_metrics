@@ -1,16 +1,16 @@
 {
-  "generadoEn": "2026-12-09T18:00:26.542Z",
-  "filas_leidas": 31356,
+  "generadoEn": "2026-12-10T12:00:08.869Z",
+  "filas_leidas": 31621,
   "validez": {
-    "validos": 25186,
-    "no_validos": 6170
+    "validos": 25409,
+    "no_validos": 6212
   },
   "universo": {
     "segmentos": [
       "Road"
     ],
-    "servicios": 26072,
-    "validos": 21377
+    "servicios": 26281,
+    "validos": 21559
   },
   "metricas": [
     {
@@ -24,7 +24,7 @@
         "rojo": null
       },
       "semaforo": "sin_umbral",
-      "valor": 748,
+      "valor": 746,
       "matriz_mes_tipo": {
         "meses": [
           "2026-09",
@@ -37,56 +37,47 @@
             "tipo": "onsite_legal_assistance",
             "segmento": "Road",
             "por_mes": {
-              "2026-09": 2,
-              "2026-12": 87,
+              "2026-12": 82,
               "2026-11": 35,
+              "2026-09": 2,
               "2026-10": 10
             },
-            "total": 134
+            "total": 129
           },
           {
             "tipo": "basic_vehicle_washing_on_site",
             "segmento": "Road",
             "por_mes": {
-              "2026-11": 80,
-              "2026-12": 38
+              "2026-12": 40,
+              "2026-11": 79
             },
-            "total": 118
+            "total": 119
           },
           {
             "tipo": "towBreakdown",
             "segmento": "Road",
             "por_mes": {
-              "2026-11": 6,
-              "2026-12": 101
+              "2026-12": 108,
+              "2026-11": 6
             },
-            "total": 107
+            "total": 114
           },
           {
             "tipo": "custodia_del_vehiculo_asegurado",
             "segmento": "Road",
             "por_mes": {
-              "2026-12": 30,
-              "2026-11": 26,
+              "2026-12": 28,
+              "2026-11": 25,
               "2026-10": 4
             },
-            "total": 60
-          },
-          {
-            "tipo": "orientacion_legal_telefonica",
-            "segmento": "Road",
-            "por_mes": {
-              "2026-11": 18,
-              "2026-12": 28
-            },
-            "total": 46
+            "total": 57
           },
           {
             "tipo": "asistencia_juridica_audiencia_transito_conciliacion",
             "segmento": "Road",
             "por_mes": {
-              "2026-09": 4,
               "2026-10": 16,
+              "2026-09": 4,
               "2026-11": 15,
               "2026-12": 10
             },
@@ -96,116 +87,134 @@
             "tipo": "jumpStart",
             "segmento": "Road",
             "por_mes": {
-              "2026-12": 25,
-              "2026-11": 15,
+              "2026-12": 23,
+              "2026-11": 14,
               "2026-10": 2
             },
-            "total": 42
+            "total": 39
+          },
+          {
+            "tipo": "orientacion_legal_telefonica",
+            "segmento": "Road",
+            "por_mes": {
+              "2026-11": 18,
+              "2026-12": 19
+            },
+            "total": 37
           },
           {
             "tipo": "desplazamiento",
             "segmento": "Road",
             "por_mes": {
-              "2026-11": 5,
               "2026-12": 27,
+              "2026-11": 5,
               "2026-10": 1,
               "2026-09": 1
             },
             "total": 34
           },
           {
+            "tipo": "towHeavyWeight",
+            "segmento": "Road",
+            "por_mes": {
+              "2026-10": 2,
+              "2026-12": 23
+            },
+            "total": 25
+          },
+          {
             "tipo": "towCollision",
             "segmento": "Road",
             "por_mes": {
-              "2026-10": 1,
               "2026-11": 4,
-              "2026-12": 26
-            },
-            "total": 31
-          },
-          {
-            "tipo": "towExtraction",
-            "segmento": "Road",
-            "por_mes": {
               "2026-12": 20,
-              "2026-11": 3
+              "2026-10": 1
             },
-            "total": 23
+            "total": 25
           },
           {
             "tipo": "reposicion_farola",
             "segmento": "Road",
             "por_mes": {
               "2026-09": 7,
-              "2026-11": 5,
+              "2026-12": 4,
               "2026-10": 6,
-              "2026-12": 4
+              "2026-11": 7
+            },
+            "total": 24
+          },
+          {
+            "tipo": "towExtraction",
+            "segmento": "Road",
+            "por_mes": {
+              "2026-12": 19,
+              "2026-11": 3
             },
             "total": 22
           },
           {
-            "tipo": "towHeavyWeight",
+            "tipo": "conductor_designado",
             "segmento": "Road",
             "por_mes": {
-              "2026-10": 2,
-              "2026-12": 20
+              "2026-12": 13
             },
-            "total": 22
+            "total": 13
           },
           {
             "tipo": "glass_replacement",
             "segmento": "Road",
             "por_mes": {
               "2026-10": 5,
+              "2026-11": 5,
               "2026-09": 1,
-              "2026-11": 3,
               "2026-12": 1
             },
-            "total": 10
+            "total": 12
           },
           {
             "tipo": "reposicion_stop",
             "segmento": "Road",
             "por_mes": {
+              "2026-11": 7,
               "2026-09": 3,
-              "2026-11": 3,
-              "2026-10": 1,
-              "2026-12": 1
+              "2026-12": 1,
+              "2026-10": 1
             },
-            "total": 8
+            "total": 12
           },
           {
-            "tipo": "conductor_designado",
+            "tipo": "flatTire",
             "segmento": "Road",
             "por_mes": {
-              "2026-12": 8
+              "2026-11": 1,
+              "2026-12": 5
             },
-            "total": 8
-          },
-          {
-            "tipo": "locksmith",
-            "segmento": "Road",
-            "por_mes": {
-              "2026-12": 7
-            },
-            "total": 7
+            "total": 6
           },
           {
             "tipo": "towTire",
             "segmento": "Road",
             "por_mes": {
-              "2026-12": 5,
+              "2026-12": 4,
               "2026-11": 1
             },
-            "total": 6
+            "total": 5
           },
           {
             "tipo": "tow_heavy_weight_collision",
             "segmento": "Road",
             "por_mes": {
-              "2026-12": 4
+              "2026-12": 5
             },
-            "total": 4
+            "total": 5
+          },
+          {
+            "tipo": "conductor_elegido",
+            "segmento": "Road",
+            "por_mes": {
+              "2026-12": 5
+            },
+            "total": 5
           },
           {
             "tipo": "instalacion",
@@ -227,28 +236,19 @@
             "total": 3
           },
           {
-            "tipo": "flatTire",
-            "segmento": "Road",
-            "por_mes": {
-              "2026-12": 2,
-              "2026-11": 1
-            },
-            "total": 3
-          },
-          {
-            "tipo": "conductor_elegido",
-            "segmento": "Road",
-            "por_mes": {
-              "2026-12": 3
-            },
-            "total": 3
-          },
-          {
             "tipo": "basic_motorcycle_washing_on_site",
             "segmento": "Road",
             "por_mes": {
               "2026-12": 1,
               "2026-11": 1
+            },
+            "total": 2
+          },
+          {
+            "tipo": "locksmith",
+            "segmento": "Road",
+            "por_mes": {
+              "2026-12": 2
             },
             "total": 2
           },
@@ -264,8 +264,8 @@
             "tipo": "panoramic_glass_breaking",
             "segmento": "Road",
             "por_mes": {
-              "2026-10": 1,
-              "2026-12": 1
+              "2026-12": 1,
+              "2026-10": 1
             },
             "total": 2
           },
@@ -274,6 +274,14 @@
             "segmento": "Road",
             "por_mes": {
               "2026-10": 1
+            },
+            "total": 1
+          },
+          {
+            "tipo": "conductor_elegido_vip",
+            "segmento": "Road",
+            "por_mes": {
+              "2026-12": 1
             },
             "total": 1
           },
@@ -297,41 +305,41 @@
         "totales_mes": {
           "2026-09": 22,
           "2026-10": 51,
-          "2026-11": 224,
-          "2026-12": 451
+          "2026-11": 229,
+          "2026-12": 444
         }
       },
       "ventana_prog_h": 48,
       "grupos": {
-        "inmediatos": 471,
-        "prog_vencidos": 252,
-        "prog_proximos": 25,
-        "prog_futuros": 39
+        "inmediatos": 450,
+        "prog_vencidos": 239,
+        "prog_proximos": 57,
+        "prog_futuros": 48
       },
       "antiguedad": {
-        "<1h": 2,
-        "1-4h": 34,
-        "4-24h": 126,
-        ">24h": 561
+        "<1h": 6,
+        "1-4h": 5,
+        "4-24h": 123,
+        ">24h": 555
       },
       "porSegmento": [
         {
           "nombre": "Road",
-          "n": 748
+          "n": 746
         }
       ],
       "porCuenta": [
         {
           "nombre": "Zurich",
-          "n": 304
+          "n": 287
         },
         {
           "nombre": "Qualitas Colombia",
-          "n": 161
+          "n": 164
         },
         {
           "nombre": "Quan",
-          "n": 118
+          "n": 121
         },
         {
           "nombre": "Seguros Mundial Vial",
@@ -339,23 +347,27 @@
         },
         {
           "nombre": "Seguros Mundial",
-          "n": 45
+          "n": 52
         },
         {
           "nombre": "ASISYA",
-          "n": 14
-        },
-        {
-          "nombre": "Connect Col OnDemand",
-          "n": 11
+          "n": 13
         },
         {
           "nombre": "Ford",
-          "n": 11
+          "n": 12
+        },
+        {
+          "nombre": "Connect Col OnDemand",
+          "n": 10
         },
         {
           "nombre": "Auteco",
-          "n": 7
+          "n": 10
+        },
+        {
+          "nombre": "TESLA",
+          "n": 9
         },
         {
           "nombre": "General Motors",
@@ -363,11 +375,7 @@
         },
         {
           "nombre": "Renault",
-          "n": 6
-        },
-        {
-          "nombre": "TESLA",
-          "n": 6
+          "n": 4
         },
         {
           "nombre": "Plan de beneficios colaboradores Connect",
@@ -376,10 +384,6 @@
         {
           "nombre": "Ituran",
           "n": 2
-        },
-        {
-          "nombre": "Movistar Asistencia",
-          "n": 1
         }
       ],
       "mas_antiguos": [
@@ -389,7 +393,7 @@
           "tipo": "onsite_legal_assistance",
           "segmento": "Road",
           "grupo": "inmediatos",
-          "edad_h": 2140.4
+          "edad_h": 2158.4
         },
         {
           "PONumber": "5535578",
@@ -397,7 +401,7 @@
           "tipo": "asistencia_juridica_audiencia_transito_conciliacion",
           "segmento": "Road",
           "grupo": "inmediatos",
-          "edad_h": 2139.8
+          "edad_h": 2157.7
         },
         {
           "PONumber": "5551785",
@@ -405,7 +409,7 @@
           "tipo": "asesoria_juridica_accidente_transito",
           "segmento": "Road",
           "grupo": "inmediatos",
-          "edad_h": 1999.5
+          "edad_h": 2017.5
         },
         {
           "PONumber": "5553386",
@@ -413,7 +417,7 @@
           "tipo": "onsite_legal_assistance",
           "segmento": "Road",
           "grupo": "inmediatos",
-          "edad_h": 1989.8
+          "edad_h": 2007.7
         },
         {
           "PONumber": "5564182",
@@ -421,7 +425,7 @@
           "tipo": "asesoria_juridica_accidente_transito",
           "segmento": "Road",
           "grupo": "inmediatos",
-          "edad_h": 1893.9
+          "edad_h": 1911.9
         },
         {
           "PONumber": "5569822",
@@ -429,7 +433,7 @@
           "tipo": "asistencia_juridica_audiencia_transito_conciliacion",
           "segmento": "Road",
           "grupo": "inmediatos",
-          "edad_h": 1849.2
+          "edad_h": 1867.2
         },
         {
           "PONumber": "5581313",
@@ -437,7 +441,7 @@
           "tipo": "asistencia_juridica_audiencia_transito_conciliacion",
           "segmento": "Road",
           "grupo": "inmediatos",
-          "edad_h": 1752.1
+          "edad_h": 1770.1
         },
         {
           "PONumber": "5581318",
@@ -445,7 +449,7 @@
           "tipo": "asistencia_juridica_audiencia_transito_conciliacion",
           "segmento": "Road",
           "grupo": "inmediatos",
-          "edad_h": 1752
+          "edad_h": 1770
         },
         {
           "PONumber": "5590994",
@@ -453,7 +457,7 @@
           "tipo": "desplazamiento",
           "segmento": "Road",
           "grupo": "inmediatos",
-          "edad_h": 1677.4
+          "edad_h": 1695.4
         },
         {
           "PONumber": "5604012",
@@ -461,7 +465,7 @@
           "tipo": "custodia_del_vehiculo_asegurado",
           "segmento": "Road",
           "grupo": "inmediatos",
-          "edad_h": 1562.4
+          "edad_h": 1580.4
         },
         {
           "PONumber": "5607979",
@@ -469,7 +473,7 @@
           "tipo": "asistencia_juridica_audiencia_transito_conciliacion",
           "segmento": "Road",
           "grupo": "inmediatos",
-          "edad_h": 1535.9
+          "edad_h": 1553.9
         },
         {
           "PONumber": "5610371",
@@ -477,7 +481,7 @@
           "tipo": "asistencia_juridica_audiencia_transito_conciliacion",
           "segmento": "Road",
           "grupo": "inmediatos",
-          "edad_h": 1515.3
+          "edad_h": 1533.3
         },
         {
           "PONumber": "5610137",
@@ -485,7 +489,7 @@
           "tipo": "towHeavyWeight",
           "segmento": "Road",
           "grupo": "prog_vencidos",
-          "edad_h": 1493
+          "edad_h": 1511
         },
         {
           "PONumber": "5616971",
@@ -493,7 +497,7 @@
           "tipo": "onsite_legal_assistance",
           "segmento": "Road",
           "grupo": "inmediatos",
-          "edad_h": 1465.2
+          "edad_h": 1483.2
         },
         {
           "PONumber": "5617458",
@@ -501,7 +505,7 @@
           "tipo": "asistencia_juridica_audiencia_transito_conciliacion",
           "segmento": "Road",
           "grupo": "inmediatos",
-          "edad_h": 1462.7
+          "edad_h": 1480.7
         },
         {
           "PONumber": "5628867",
@@ -509,7 +513,7 @@
           "tipo": "reposicion_farola",
           "segmento": "Road",
           "grupo": "inmediatos",
-          "edad_h": 1365.4
+          "edad_h": 1383.4
         },
         {
           "PONumber": "5629076",
@@ -517,7 +521,7 @@
           "tipo": "onsite_legal_assistance",
           "segmento": "Road",
           "grupo": "inmediatos",
-          "edad_h": 1364.4
+          "edad_h": 1382.4
         },
         {
           "PONumber": "5629629",
@@ -525,7 +529,7 @@
           "tipo": "reposicion_farola",
           "segmento": "Road",
           "grupo": "inmediatos",
-          "edad_h": 1361.8
+          "edad_h": 1379.8
         },
         {
           "PONumber": "5632722",
@@ -533,7 +537,7 @@
           "tipo": "asistencia_juridica_audiencia_transito_conciliacion",
           "segmento": "Road",
           "grupo": "inmediatos",
-          "edad_h": 1339
+          "edad_h": 1357
         },
         {
           "PONumber": "5635258",
@@ -541,7 +545,7 @@
           "tipo": "desplazamiento",
           "segmento": "Road",
           "grupo": "inmediatos",
-          "edad_h": 1318.4
+          "edad_h": 1336.4
         },
         {
           "PONumber": "5638109",
@@ -549,7 +553,7 @@
           "tipo": "custodia_del_vehiculo_asegurado",
           "segmento": "Road",
           "grupo": "inmediatos",
-          "edad_h": 1296.8
+          "edad_h": 1314.8
         },
         {
           "PONumber": "5639315",
@@ -557,7 +561,7 @@
           "tipo": "onsite_legal_assistance",
           "segmento": "Road",
           "grupo": "inmediatos",
-          "edad_h": 1291.7
+          "edad_h": 1309.7
         },
         {
           "PONumber": "5639518",
@@ -565,7 +569,7 @@
           "tipo": "custodia_del_vehiculo_asegurado",
           "segmento": "Road",
           "grupo": "inmediatos",
-          "edad_h": 1290.7
+          "edad_h": 1308.7
         },
         {
           "PONumber": "5599430",
@@ -573,7 +577,7 @@
           "tipo": "instalacion",
           "segmento": "Road",
           "grupo": "prog_vencidos",
-          "edad_h": 1285
+          "edad_h": 1303
         },
         {
           "PONumber": "5583107",
@@ -581,7 +585,7 @@
           "tipo": "replacement_due_to_theft_of_side_windows",
           "segmento": "Road",
           "grupo": "prog_vencidos",
-          "edad_h": 1285
+          "edad_h": 1303
         },
         {
           "PONumber": "5642558",
@@ -589,7 +593,7 @@
           "tipo": "onsite_legal_assistance",
           "segmento": "Road",
           "grupo": "inmediatos",
-          "edad_h": 1263.9
+          "edad_h": 1281.9
         },
         {
           "PONumber": "5648179",
@@ -597,7 +601,7 @@
           "tipo": "asistencia_juridica_audiencia_transito_conciliacion",
           "segmento": "Road",
           "grupo": "inmediatos",
-          "edad_h": 1213.4
+          "edad_h": 1231.4
         },
         {
           "PONumber": "5649103",
@@ -605,7 +609,7 @@
           "tipo": "onsite_legal_assistance",
           "segmento": "Road",
           "grupo": "inmediatos",
-          "edad_h": 1202.9
+          "edad_h": 1220.9
         },
         {
           "PONumber": "5652278",
@@ -613,7 +617,7 @@
           "tipo": "asistencia_juridica_audiencia_transito_conciliacion",
           "segmento": "Road",
           "grupo": "inmediatos",
-          "edad_h": 1180.1
+          "edad_h": 1198.1
         },
         {
           "PONumber": "5650617",
@@ -621,7 +625,7 @@
           "tipo": "asistencia_juridica_audiencia_transito_conciliacion",
           "segmento": "Road",
           "grupo": "prog_vencidos",
-          "edad_h": 1174
+          "edad_h": 1192
         }
       ],
       "notas": []
@@ -637,31 +641,21 @@
         "rojo": null
       },
       "semaforo": "sin_umbral",
-      "valor": -97,
+      "valor": 32,
       "formato": "signo",
-      "dia_referencia": "2026-12-08",
+      "dia_referencia": "2026-12-09",
       "ayer": {
-        "creados": 170,
-        "cerrados": 267,
-        "neto": -97
+        "creados": 268,
+        "cerrados": 236,
+        "neto": 32
       },
       "promedio": {
-        "creados": 245.9,
-        "cerrados": 217.7,
-        "neto": 28.2,
+        "creados": 245.5,
+        "cerrados": 218.4,
+        "neto": 27.2,
         "dias": 30
       },
       "serie": [
-        {
-          "dia": "2026-11-09",
-          "creados": 278,
-          "creados_finalizados": 258,
-          "creados_activos": 8,
-          "creados_cancelados": 12,
-          "cerrados": 219,
-          "neto": 59,
-          "parcial": false
-        },
         {
           "dia": "2026-11-10",
           "creados": 225,
@@ -714,12 +708,12 @@
         },
         {
           "dia": "2026-11-15",
-          "creados": 183,
+          "creados": 182,
           "creados_finalizados": 165,
-          "creados_activos": 3,
+          "creados_activos": 2,
           "creados_cancelados": 15,
           "cerrados": 161,
-          "neto": 22,
+          "neto": 21,
           "parcial": false
         },
         {
@@ -744,12 +738,12 @@
         },
         {
           "dia": "2026-11-18",
-          "creados": 226,
-          "creados_finalizados": 207,
+          "creados": 227,
+          "creados_finalizados": 208,
           "creados_activos": 6,
           "creados_cancelados": 13,
           "cerrados": 232,
-          "neto": -6,
+          "neto": -5,
           "parcial": false
         },
         {
@@ -805,8 +799,8 @@
         {
           "dia": "2026-11-24",
           "creados": 252,
-          "creados_finalizados": 214,
-          "creados_activos": 20,
+          "creados_finalizados": 215,
+          "creados_activos": 19,
           "creados_cancelados": 18,
           "cerrados": 182,
           "neto": 70,
@@ -845,8 +839,8 @@
         {
           "dia": "2026-11-28",
           "creados": 311,
-          "creados_finalizados": 264,
-          "creados_activos": 23,
+          "creados_finalizados": 265,
+          "creados_activos": 22,
           "creados_cancelados": 24,
           "cerrados": 209,
           "neto": 102,
@@ -854,12 +848,12 @@
         },
         {
           "dia": "2026-11-29",
-          "creados": 190,
-          "creados_finalizados": 164,
+          "creados": 191,
+          "creados_finalizados": 165,
           "creados_activos": 18,
           "creados_cancelados": 8,
           "cerrados": 240,
-          "neto": -50,
+          "neto": -49,
           "parcial": false
         },
         {
@@ -874,40 +868,40 @@
         },
         {
           "dia": "2026-12-01",
-          "creados": 269,
-          "creados_finalizados": 237,
-          "creados_activos": 19,
+          "creados": 270,
+          "creados_finalizados": 242,
+          "creados_activos": 15,
           "creados_cancelados": 13,
           "cerrados": 197,
-          "neto": 72,
+          "neto": 73,
           "parcial": false
         },
         {
           "dia": "2026-12-02",
           "creados": 257,
-          "creados_finalizados": 217,
-          "creados_activos": 31,
+          "creados_finalizados": 225,
+          "creados_activos": 23,
           "creados_cancelados": 9,
-          "cerrados": 259,
-          "neto": -2,
+          "cerrados": 261,
+          "neto": -4,
           "parcial": false
         },
         {
           "dia": "2026-12-03",
           "creados": 261,
-          "creados_finalizados": 200,
-          "creados_activos": 44,
+          "creados_finalizados": 211,
+          "creados_activos": 33,
           "creados_cancelados": 17,
-          "cerrados": 213,
-          "neto": 48,
+          "cerrados": 214,
+          "neto": 47,
           "parcial": false
         },
         {
           "dia": "2026-12-04",
           "creados": 307,
-          "creados_finalizados": 236,
-          "creados_activos": 37,
-          "creados_cancelados": 34,
+          "creados_finalizados": 239,
+          "creados_activos": 33,
+          "creados_cancelados": 35,
           "cerrados": 244,
           "neto": 63,
           "parcial": false
@@ -915,8 +909,8 @@
         {
           "dia": "2026-12-05",
           "creados": 322,
-          "creados_finalizados": 244,
-          "creados_activos": 47,
+          "creados_finalizados": 249,
+          "creados_activos": 42,
           "creados_cancelados": 31,
           "cerrados": 152,
           "neto": 170,
@@ -924,42 +918,52 @@
         },
         {
           "dia": "2026-12-06",
-          "creados": 214,
-          "creados_finalizados": 165,
-          "creados_activos": 38,
+          "creados": 213,
+          "creados_finalizados": 168,
+          "creados_activos": 34,
           "creados_cancelados": 11,
           "cerrados": 204,
-          "neto": 10,
+          "neto": 9,
           "parcial": false
         },
         {
           "dia": "2026-12-07",
           "creados": 336,
-          "creados_finalizados": 221,
-          "creados_activos": 91,
-          "creados_cancelados": 24,
+          "creados_finalizados": 237,
+          "creados_activos": 74,
+          "creados_cancelados": 25,
           "cerrados": 307,
           "neto": 29,
           "parcial": false
         },
         {
           "dia": "2026-12-08",
-          "creados": 170,
-          "creados_finalizados": 64,
-          "creados_activos": 93,
-          "creados_cancelados": 13,
+          "creados": 169,
+          "creados_finalizados": 96,
+          "creados_activos": 56,
+          "creados_cancelados": 17,
           "cerrados": 267,
-          "neto": -97,
+          "neto": -98,
           "parcial": false
         },
         {
           "dia": "2026-12-09",
-          "creados": 86,
-          "creados_finalizados": 8,
-          "creados_activos": 78,
+          "creados": 268,
+          "creados_finalizados": 85,
+          "creados_activos": 178,
+          "creados_cancelados": 5,
+          "cerrados": 236,
+          "neto": 32,
+          "parcial": false
+        },
+        {
+          "dia": "2026-12-10",
+          "creados": 0,
+          "creados_finalizados": 0,
+          "creados_activos": 0,
           "creados_cancelados": 0,
-          "cerrados": 75,
-          "neto": 11,
+          "cerrados": 0,
+          "neto": 0,
           "parcial": true
         }
       ],
@@ -967,7 +971,7 @@
     }
   ],
   "advertencias": [
-    "41 servicios quedaron fuera del tablero por no tener segmento asignado",
-    "Tipos sin segmento en la pestaña de segmentos: red_descuentos_servicios_medicos, traslado_seguro, ambulance, telemedicina_especialistas, examenes_prequirurgicos_para_esterilizacion, informative_call, hotel_por_averia_o_accidente, legal, home_nurse, repatriacion_acompanantes, lavado_chasis_camioneta, on_site_legal_assistance, basic_mechanics, medical_expenses, motorcycle_alignment_and_balancing_basic_brake_service, orientacion_legal_virtual"
+    "43 servicios quedaron fuera del tablero por no tener segmento asignado",
+    "Tipos sin segmento en la pestaña de segmentos: ambulance, examenes_prequirurgicos_para_esterilizacion, telemedicina_especialistas, transporte_en_ambulancia_por_accidente, red_descuentos_servicios_medicos, informative_call, hotel_por_averia_o_accidente, home_nurse, traslado_seguro, legal, lavado_chasis_camioneta, repatriacion_acompanantes, on_site_legal_assistance, basic_mechanics, medical_expenses, motorcycle_alignment_and_balancing_basic_brake_service, orientacion_legal_virtual"
   ]
 }
